@@ -1,0 +1,26 @@
+﻿# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*~
+
+# Python (for scripts/secret-scan.py and contributor local envs)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.local
+
+# Build / dist artifacts
+dist/
+build/
+target/
